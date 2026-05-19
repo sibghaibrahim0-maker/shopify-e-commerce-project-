@@ -1,2 +1,2 @@
-# shopify-e-commerce-project-
-I am a  beginner in web development and e-commerce currently building my skills through practical projects 
+I am a beginner in web development and e-commerce, currently building my skills through practical projects. I have completed a Coursera course on creating an e-commerce store using Shopify, where I learned product management, collections, orders, discounts, and storefront customization.
+I enjoy learning new technologies and working on real-world projects to improve my development and problem-solving skills. My goal is to grow as a developer and build professional-level projects for my portfolio.
